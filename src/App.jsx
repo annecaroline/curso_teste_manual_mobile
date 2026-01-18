@@ -131,7 +131,7 @@ export default function LandingCursoTesteBasico() {
       </header>
 
       {/* Hero */}
-      <section id="cursos" >
+      <section id="cursos" > 
         <div className="max-w-6xl mx-auto px-2 py-16 md:py-18 grid md:grid-cols-3 gap-10 items-center">
           <a href="https://www.simplificandoteste.com.br/cursos/"><Button className="w-full rounded-2xl mt-2">Curso Básico de Teste de Software</Button></a>
           <a href="#home"><Button className="w-full rounded-2xl mt-2">Curso de Testes para Aplicativos Móveis</Button></a>
